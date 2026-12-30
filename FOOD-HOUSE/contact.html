@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOOD HOUSE - Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="contact-page">
+    <!-- En-tête : logo + navigation -->
+    <header class="header">
+        <a href="index.html" class="logo">FOOD<span>HOUSE</span></a>
+        <nav class="nav">
+            <a href="index.html">Accueil</a>
+            <a href="menu.html">Menu</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Titre de la page -->
+        <section class="page-title">
+            <h1>Contactez-nous</h1>
+            <p>Une question ou une réservation ? Écrivez-nous !</p>
+        </section>
+
+        <!-- Bloc contact : informations + formulaire -->
+        <section class="contact">
+
+            <!-- Informations de contact -->
+            <div class="contact-info">
+                <h2>Nos coordonnées</h2>
+                <p><strong>Adresse :</strong> 12 Avenue Habib Bourguiba, Tunis</p>
+                <p><strong>Téléphone :</strong> +216 71 234 567</p>
+                <p><strong>Email :</strong> contact@foodhouse.tn</p>
+                <p><strong>Horaires :</strong> Tous les jours, de 11h à 23h</p>
+            </div>
+
+            <!-- Formulaire de contact -->
+            <form class="contact-form" action="#" method="post">
+                <h2>Envoyer un message</h2>
+
+                <label for="name">Nom</label>
+                <input type="text" id="name" name="name" placeholder="Votre nom" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="exemple@email.com" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Votre message..." required></textarea>
+
+                <button type="submit" class="btn">Envoyer</button>
+            </form>
+
+        </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="footer">
+        <p>&copy; 2026 FOOD HOUSE - Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>

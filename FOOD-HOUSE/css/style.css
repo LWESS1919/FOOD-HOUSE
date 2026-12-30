@@ -1,0 +1,333 @@
+/* =========================================
+   FOOD HOUSE - Feuille de style principale
+   ========================================= */
+
+/* ---------- 1. Variables (couleurs) ---------- */
+:root {
+    --orange: #e8730c;
+    --orange-dark: #c95f05;
+    --cream: #fff6e9;
+    --brown: #3b2414;
+    --white: #ffffff;
+}
+
+/* ---------- 2. Remise à zéro ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ---------- 3. Style général de la page ---------- */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: var(--cream);
+    color: var(--brown);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ---------- 4. En-tête et navigation ---------- */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: var(--brown);
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: var(--white);
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--orange);
+}
+
+.nav {
+    display: flex;
+    gap: 25px;
+}
+
+.nav a {
+    color: var(--cream);
+    text-decoration: none;
+    font-weight: 600;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    transition: color 0.3s, border-color 0.3s;
+}
+
+.nav a:hover,
+.nav a.active {
+    color: var(--orange);
+    border-bottom-color: var(--orange);
+}
+
+/* ---------- 5. Bouton ---------- */
+.btn {
+    display: inline-block;
+    background-color: var(--orange);
+    color: var(--white);
+    padding: 12px 30px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.btn:hover {
+    background-color: var(--orange-dark);
+    transform: translateY(-3px);
+}
+
+/* ---------- 6. Section héro (page d'accueil) ---------- */
+.hero {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--white);
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("../images/hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+/* ---------- 7. Section à propos ---------- */
+.about {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 8%;
+}
+
+.about img {
+    width: 50%;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.about h2 {
+    font-size: 34px;
+    color: var(--orange);
+    margin-bottom: 15px;
+}
+
+.about p {
+    margin-bottom: 15px;
+}
+
+/* ---------- 8. Titre des pages Menu et Contact ---------- */
+.page-title {
+    text-align: center;
+    padding: 60px 20px 20px;
+}
+
+.page-title h1 {
+    font-size: 40px;
+    color: var(--orange);
+}
+
+/* ---------- 9. Grille du menu ---------- */
+.menu-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px 8% 80px;
+}
+
+/* ---------- 10. Cartes des plats ---------- */
+.card {
+    width: 300px;
+    background-color: var(--white);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card h3 {
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 15px;
+    color: #6b5444;
+    margin-bottom: 15px;
+}
+
+.price {
+    display: inline-block;
+    background-color: var(--cream);
+    color: var(--orange);
+    font-weight: bold;
+    padding: 5px 15px;
+    border-radius: 20px;
+}
+
+/* ---------- 11. Page contact ---------- */
+.contact {
+    display: flex;
+    gap: 40px;
+    padding: 40px 8% 80px;
+}
+
+.contact-info,
+.contact-form {
+    flex: 1;
+background-color: #21140d;
+color: white;    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.contact-info h2,
+.contact-form h2 {
+    color: var(--orange);
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    margin-bottom: 15px;
+}
+
+/* ---------- 12. Formulaire ---------- */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 2px solid #eadbc8;
+    border-radius: 10px;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: var(--orange);
+}
+
+.contact-form .btn {
+    align-self: flex-start;
+}
+
+/* ---------- 13. Pied de page ---------- */
+.footer {
+    background-color: var(--brown);
+    color: var(--cream);
+    text-align: center;
+    padding: 25px;
+}
+
+/* ---------- 14. Responsive (téléphone / tablette) ---------- */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .about,
+    .contact {
+        flex-direction: column;
+    }
+
+    .about img {
+        width: 100%;
+    }
+}
+body.menu-page {
+    background-image: url("../images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+/* Améliorer la visibilité du texte Menu */
+.menu-page .page-title h1 {
+    color: #ff8a00;
+}
+
+.menu-page .page-title p {
+    color: #ffffff;
+    text-shadow: 1px 1px 4px #000000;
+}
+.menu-page .page-title h1 {
+    text-shadow: 2px 2px 5px #000000;
+}
+/* Background page Contact */
+body.contact-page {
+    background-image: url("../images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+/* Texte du titre */
+.contact-page .page-title p {
+    color: white;
+    text-shadow: 1px 1px 4px black;
+}
